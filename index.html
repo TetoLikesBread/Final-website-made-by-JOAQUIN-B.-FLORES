@@ -426,8 +426,9 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     <div id="intro">
         <p>
-            WARNING: this game has loud sounds and jumpscares.<br>
-            Win a round, then click HIT to slash the anomalies heart.<br>
+            WARNING: this game has a VERY loud sounds and UNNERVING jumpscares.<br>
+            If you have any health related conditions or you're just get scared easily. Please kindly leave the game and enjoy exploring the website.<br>
+            Click "Slash the Anomaly: to win a round.<br>
             Slash all 3 hearts to escape. If you lose all 3 of yours, you lose.
         </p>
         <button onclick="startGame()">Start</button>
@@ -465,14 +466,14 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
         <p><button onclick="closeGame()">Leave</button></p>
 
-        <p class="hint">It doesn't like to be poked... 3 times is the limit</p>
+        <p class="hint">It doesn't like to be poked... only 3 times is the limit</p>
     </div>
 
     <div id="end" style="display:none">
         <h2 id="endTitle"></h2>
         <p id="endText"></p>
         <button id="gate" onclick="closeGame()">Leave</button>
-        <button id="retryBtn" onclick="startGame()">Try again</button>
+        <button id="retryBtn" onclick="startGame()">Try again ?</button>
     </div>
 
 </div>
@@ -760,17 +761,17 @@ function endGame(won) {
     show("end");
 
     if (won) {
-        foundSecret("win", "You beat the demon!");
+        foundSecret("win", "You beat the Anomaly!");
 
         document.getElementById("game").className = "";
-        document.getElementById("endTitle").innerHTML = "YOU ESCAPED";
-        document.getElementById("endText").innerHTML = "The anomaly is dead. You escaped!";
+        document.getElementById("endTitle").innerHTML = "YOU ESCAPED !";
+        document.getElementById("endText").innerHTML = "The anomaly is dead.";
 
         document.getElementById("gate").style.display = "inline-block";
         document.getElementById("retryBtn").style.display = "none";
     } else {
         document.getElementById("endTitle").innerHTML = "The Anomaly consumed you";
-        document.getElementById("endText").innerHTML = "The Anomaly wins this time.";
+        document.getElementById("endText").innerHTML = "You're dead.";
 
         document.getElementById("gate").style.display = "none";
         document.getElementById("retryBtn").style.display = "inline-block";
@@ -1083,7 +1084,7 @@ function ultimate() {
     });
 }
 
-console.log("Psst... there are 6 secrets on this page. Try typing some words!");
+console.log("Psst... there are 6 secrets on this page. Try to click some buttons scattered around or type words!");
 </script>
 
 </body>
