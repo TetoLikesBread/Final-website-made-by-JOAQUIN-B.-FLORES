@@ -460,13 +460,13 @@ footer {
 <!-- MINI GAME -->
 <div id="game">
 
-    <h2>Rock Paper Scissors vs the Demon</h2>
+    <h2>Rock Paper Scissors vs the Anomaly</h2>
 
     <div id="intro">
         <p>
             WARNING: this game has loud sounds and jumpscares.<br>
-            Win a round, then click HIT to slash the demon's heart.<br>
-            Cut all 3 hearts to escape. If you lose all 3 of yours, you lose.
+            Win a round, then click HIT to slash the anomalies heart.<br>
+            Slash all 3 hearts to escape. If you lose all 3 of yours, you lose.
         </p>
         <button onclick="startGame()">Start</button>
         <button onclick="closeGame()">Leave</button>
@@ -496,7 +496,7 @@ footer {
         <button class="choice" onclick="choose(2)">✂️ Scissors</button>
 
         <p>
-            <button id="hitBtn" onclick="hit()">⚔️ HIT! Slash its heart</button>
+            <button id="hitBtn" onclick="hit()"> Slash the Anomaly </button>
         </p>
 
         <p><button onclick="closeGame()">Leave</button></p>
@@ -791,13 +791,13 @@ function endGame(won) {
 
         document.getElementById("game").className = "";
         document.getElementById("endTitle").innerHTML = "YOU ESCAPED";
-        document.getElementById("endText").innerHTML = "The demon is gone. You escaped!";
+        document.getElementById("endText").innerHTML = "The anomaly is dead. You escaped!";
 
         document.getElementById("gate").style.display = "inline-block";
         document.getElementById("retryBtn").style.display = "none";
     } else {
-        document.getElementById("endTitle").innerHTML = "YOUR SOUL IS MINE";
-        document.getElementById("endText").innerHTML = "The demon wins this time.";
+        document.getElementById("endTitle").innerHTML = "The Anomaly consumed you";
+        document.getElementById("endText").innerHTML = "The Anomaly wins this time.";
 
         document.getElementById("gate").style.display = "none";
         document.getElementById("retryBtn").style.display = "inline-block";
@@ -868,7 +868,7 @@ function pokeDemon() {
 
     if (pokes == 3) {
         pokes = 0;
-        foundSecret("demon", "The demon says: stop poking me!");
+        foundSecret("demon", " Anomaly: stop poking me!");
     }
 }
 
