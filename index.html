@@ -6,7 +6,7 @@
 <title>Joaquin Flores - About Me</title>
 
 <style>
-/* basic stuff so it works on any screen */
+/* GENERAL RESPONSIVENESS */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
@@ -16,9 +16,8 @@ body {
     color: #f0f0f0;
     margin: 0;
     line-height: 1.6;
-	overflow-x: hidden;
+    overflow-x: hidden;
 }
-
 
 .container {
     width: 100%;
@@ -27,7 +26,7 @@ body {
     padding: 20px;
 }
 
-/* the intro part with my pic */
+/* PROFILE SECTION */
 .intro {
     display: flex;
     align-items: center;
@@ -37,7 +36,6 @@ body {
 }
 
 .intro div { flex: 1; min-width: 250px; }
-
 
 .intro img,
 .intro .photo {
@@ -58,9 +56,10 @@ body {
     text-align: center;
     background: #333;
 }
+
 .intro .photo { flex: none; min-width: 0; }
 
-/* top nav bar */
+/* NAVIGATION */
 header {
     display: flex;
     justify-content: center;
@@ -74,6 +73,7 @@ header {
 
 header a { color: #fff; margin: 0 10px; text-decoration: none; }
 header a:hover { text-decoration: underline; }
+
 h1 { margin-bottom: 0; }
 
 h2 {
@@ -84,8 +84,7 @@ h2 {
 
 ul { padding-left: 20px; }
 
-
-/* pics and vids */
+/* IMAGES AND VIDEOS */
 .media { margin-top: 15px; }
 
 .media img,
@@ -97,9 +96,13 @@ ul { padding-left: 20px; }
     border: 2px solid #555;
 }
 
-.placeholder { border: 2px dashed #777; padding: 15px; color: #aaa; }
+.placeholder {
+    border: 2px dashed #777;
+    padding: 15px;
+    color: #aaa;
+}
 
-/* faint hint text for the secrets */
+/* CLUES */
 .hint {
     color: #aaa;
     opacity: 0.4;
@@ -107,8 +110,7 @@ ul { padding-left: 20px; }
     margin: 10px 0 0;
 }
 
-
-/* buttons */
+/* BUTTONS */
 button {
     background: #e43f5a;
     color: white;
@@ -124,9 +126,10 @@ button {
 
 button:hover { background: #ff5c77; }
 button:disabled { background: #666; cursor: not-allowed; }
+
 footer { text-align: center; padding: 20px; color: #aaa; }
 
-/* secret popup + the eye */
+/* SECRETS */
 #secretBox {
     display: none;
     position: fixed;
@@ -146,8 +149,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 #eye { opacity: 0.12; cursor: pointer; }
 #eye:hover { opacity: 0.6; }
 
-
-/* secret buttons for phones, hidden on desktop */
+/* HIDDEN MOBILE SECRET BUTTONS (only exist on phones) */
 .ghostBtn {
     display: none;
     background: #333;
@@ -162,7 +164,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 .ghostBtn:hover,
 .ghostBtn:active { background: #444; opacity: 0.7; }
 
-/* the ultimate attack screen */
+/* ULTIMATE ATTACK */
 #ultimate {
     display: none;
     position: fixed;
@@ -189,7 +191,6 @@ footer { text-align: center; padding: 20px; color: #aaa; }
     overflow-wrap: anywhere;
 }
 
-
 .slash {
     position: absolute;
     left: -50%;
@@ -208,7 +209,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
     100% { transform: translate(-6px, -10px); }
 }
 
-/* rock paper scissors game */
+/* MINI GAME */
 #game {
     display: none;
     position: fixed;
@@ -225,9 +226,9 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 }
 
 #game h2 { border: none; color: #e43f5a; }
+
 #demon { font-size: clamp(45px, 10vw, 70px); }
 
-/* shake when poked */
 @keyframes tremble {
     0% { transform: translate(-6px, 4px); }
     25% { transform: translate(6px, -4px); }
@@ -236,10 +237,9 @@ footer { text-align: center; padding: 20px; color: #aaa; }
     100% { transform: translate(0, 0); }
 }
 
-
 #demon.poked { animation: tremble 0.08s linear 4; }
 
-/* red text the anomaly says */
+/* TALKING ANOMALY (red text under the anomaly) */
 #demonSay {
     color: #b30000;
     font-weight: bold;
@@ -249,9 +249,10 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 }
 
 .hand { font-size: clamp(35px, 8vw, 60px); margin: 0 10px; }
+
 #hitBtn { background: gold; color: black; display: none; font-weight: bold; }
 
-/* jumpscare pic */
+/* the jumpscare shows a picture */
 #scare {
     display: none;
     position: fixed;
@@ -264,10 +265,10 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 }
 
 #scare img { width: 100%; height: 100%; object-fit: contain; }
+
 #gate { display: none; }
 
-
-/* phone layout */
+/* MOBILE */
 @media screen and (max-width: 600px) {
     .container { padding: 15px; }
 
@@ -280,6 +281,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     h1 { font-size: 26px; }
     h2 { font-size: 21px; }
+
     #game h2 { font-size: 22px; }
     #game button { padding: 12px; font-size: 14px; }
 
@@ -307,7 +309,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
 <div class="container">
 
-    <!-- about me -->
+    <!-- ABOUT -->
     <h2 id="about">About Me</h2>
     <div class="intro">
         <div>
@@ -319,13 +321,13 @@ footer { text-align: center; padding: 20px; color: #aaa; }
         <img src="Joaquin.jpg" alt="My photo">
     </div>
 
-   <!-- personality -->
+   <!-- Personality -->
     <h2 id="personality">Personality</h2>
     <ul>
         <li>I'm a silly person who is shy and silent in new places, where I stay observant like a security camera, but around my close friends and family I become so talkative and confident that they wish I had a mute button</li>
         </ul>
 	
-    <!-- hobbies -->
+    <!-- HOBBIES -->
     <h2 id="hobbies">Hobbies</h2>
     <ul>
         <li>Play Rhythm games (I love it the most), Visual novel games, and Fighting games</li>
@@ -370,7 +372,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     <p class="hint">every player knows a secret command... they type two g's, a, d, h and an i, or just simply find a button :)</p>
 
-    <!-- likes -->
+    <!-- LIKES -->
     <h2 id="likes">Things I Like</h2>
     <ul>
         <li>Favorite food: Pork steak, Fried siomai rice</li>
@@ -391,10 +393,10 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     <p class="hint">ghosts don't say hi. they say one word. boo. try typing it.</p>
 
-    <!-- phone-only secret #1, super faint -->
+    <!-- hidden mobile secret #1 (phones only, very faint) -->
     <button class="ghostBtn" onclick="mobileBoo()">boo?</button>
 
-    <!-- schools -->
+    <!-- SCHOOL -->
     <h2 id="school">My Schools</h2>
 	<li>College</li>
         <p>
@@ -409,7 +411,6 @@ footer { text-align: center; padding: 20px; color: #aaa; }
         Sulat National HighSchool (SNH) Eastern Samar   </p>
 	<p>
     <li>Elementary School</li>
-	<p>
         Sta. Quiteria Elementary School (SQES) Caloocan City  </p>
 	<p>
         Rosa L. Susano - Novaliches Elementary School (RLSNES) Novaliches, Quezon City   </p>
@@ -417,7 +418,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     <p class="hint">teachers call your name again and again... try it with mine, at the very bottom. five times.</p>
 
-    <!-- goals -->
+    <!-- GOALS -->
     <h2 id="goals">My Goals</h2>
     <ul>
         <li>Finish my degree</li>
@@ -429,7 +430,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
     <p class="hint">finish what you start. slash all three hearts of the anomaly and escape.</p>
 
-    <!-- phone-only secret #2, also faint -->
+    <!-- hidden mobile secret #2 (phones only, very faint) -->
     <button class="ghostBtn" onclick="mobileUltimate()">天</button>
     <p class="hint">something at the very bottom of this page is watching you.</p>
 
@@ -447,7 +448,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
     <div id="ultText"></div>
 </div>
 
-<!-- the mini game -->
+<!-- MINI GAME -->
 <div id="game">
 
     <h2>Rock Paper Scissors vs the Anomaly</h2>
@@ -470,7 +471,7 @@ footer { text-align: center; padding: 20px; color: #aaa; }
             <img src="scare-closed.jpg" style="height:150px; max-width:100%;">
         </div>
 
-        <!-- anomaly talks here -->
+        <!-- the anomaly talks here -->
         <p id="demonSay"></p>
 
         <p id="msg">Choose your move!</p>
@@ -507,25 +508,25 @@ footer { text-align: center; padding: 20px; color: #aaa; }
 
 </div>
 
-<!-- jumpscare pic, shows when you lose a heart -->
+<!-- JUMPSCARE SCREEN (open mouth picture, shown when you lose a heart) -->
 <div id="scare">
     <img id="scareImg" src="scare-open.jpg" alt="">
 </div>
 
 <script>
-// ----- audio -----
+// ----- AUDIO -----
 
 var audio;
 
-// makes the audio thing, or wakes it up if it's asleep
 function getAudio() {
     var AudioContextClass = window.AudioContext || window.webkitAudioContext;
-    if (!AudioContextClass) return null;
 
+    if (!AudioContextClass) return null;
 
     if (!audio) {
         audio = new AudioContextClass();
     }
+
     if (audio.state === "suspended") {
         audio.resume();
     }
@@ -533,9 +534,9 @@ function getAudio() {
     return audio;
 }
 
-// plays a simple beep, used for the drums and stuff
 function beep(freq, type, seconds, volume) {
     var a = getAudio();
+
     if (!a) return;
 
     var o = a.createOscillator();
@@ -543,7 +544,6 @@ function beep(freq, type, seconds, volume) {
 
     o.type = type;
     o.frequency.value = freq;
-
 
     g.gain.setValueAtTime(volume, a.currentTime);
     g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + seconds);
@@ -555,12 +555,11 @@ function beep(freq, type, seconds, volume) {
     o.stop(a.currentTime + seconds);
 }
 
-// sound files
+// AUDIO FILES
 var screamAudio = new Audio("66.mp3");
 screamAudio.preload = "none";
 
-// ----- slash sounds -----
-// a few copies so fast slashes don't cut each other off
+// ----- SLASH AUDIO POOL -----
 
 var slashPool = [];
 var slashPoolSize = 8;
@@ -568,13 +567,14 @@ var slashNext = 0;
 
 for (var i = 0; i < slashPoolSize; i++) {
     var sound = new Audio("undertale-slash.mp3");
+
     sound.preload = "auto";
     sound.volume = 1;
+
     slashPool.push(sound);
 }
 
-
-// restart a sound and play it
+// REUSABLE AUDIO FUNCTION
 function playSound(sound) {
     sound.pause();
     sound.currentTime = 0;
@@ -588,7 +588,6 @@ function playSound(sound) {
     }
 }
 
-// scream, cut off after 1 sec
 function screamSound() {
     playSound(screamAudio);
 
@@ -598,12 +597,14 @@ function screamSound() {
     }, 1000);
 }
 
-// grabs the next slash sound from the pool
+// IMPROVED SLASH SOUND
 function slashSound() {
     var sound = slashPool[slashNext];
+
     slashNext = (slashNext + 1) % slashPoolSize;
 
     sound.currentTime = 0;
+
     var playback = sound.play();
 
     if (playback !== undefined) {
@@ -613,7 +614,7 @@ function slashSound() {
     }
 }
 
-// ----- game -----
+// ----- GAME -----
 
 var myHearts, deHearts, waitingForHit;
 
@@ -625,31 +626,33 @@ bgMusic.preload = "none";
 var moves = ["🪨", "📜", "✂️"];
 var names = ["Rock", "Paper", "Scissors"];
 
-// open the game screen
 function openGame() {
     document.getElementById("game").style.display = "block";
     document.getElementById("game").className = "";
     show("intro");
 }
 
-// close it, stop music, reset stuff
 function closeGame() {
     bgMusic.pause();
     bgMusic.currentTime = 0;
+
     resetDemonTalk();
 
     document.getElementById("game").style.display = "none";
     window.scrollTo(0, 0);
 }
 
-// switch between intro / play / end screens
 function show(which) {
-    document.getElementById("intro").style.display = which == "intro" ? "block" : "none";
-    document.getElementById("play").style.display = which == "play" ? "block" : "none";
-    document.getElementById("end").style.display = which == "end" ? "block" : "none";
+    document.getElementById("intro").style.display =
+        which == "intro" ? "block" : "none";
+
+    document.getElementById("play").style.display =
+        which == "play" ? "block" : "none";
+
+    document.getElementById("end").style.display =
+        which == "end" ? "block" : "none";
 }
 
-// turns a number into hearts (red = left, black = lost)
 function hearts(n) {
     var text = "";
 
@@ -660,13 +663,11 @@ function hearts(n) {
     return text;
 }
 
-
 function updateHearts() {
     document.getElementById("myHearts").innerHTML = hearts(myHearts);
     document.getElementById("deHearts").innerHTML = hearts(deHearts);
 }
 
-// start / restart the game
 function startGame() {
     var a = getAudio();
 
@@ -694,24 +695,25 @@ function startGame() {
     show("play");
 
     bgMusic.currentTime = 0;
+
     bgMusic.play().catch(function(e) {
         console.log("Background music error:", e);
     });
 }
 
-// turn the rock/paper/scissors buttons on or off
 function setChoices(on) {
     var list = document.getElementsByClassName("choice");
+
     for (var i = 0; i < list.length; i++) {
         list[i].disabled = !on;
     }
 }
 
-// open mouth pic + scream for 1 sec
+// Shows the open mouth picture + scream for 1 second
 function jumpscare() {
     var s = document.getElementById("scare");
 
-    // clear the anomaly's text so it's gone after the scare
+    // remove the anomaly's text right away so it's gone when the game screen returns
     clearTimeout(sayTimer);
     var say = document.getElementById("demonSay");
     say.innerHTML = "";
@@ -725,7 +727,6 @@ function jumpscare() {
     }, 1000);
 }
 
-// player picks a move, then we check who won
 function choose(m) {
     if (waitingForHit) return;
 
@@ -739,7 +740,6 @@ function choose(m) {
     if (m == c) {
         msg.innerHTML = "Draw!";
     } else if ((m - c + 3) % 3 == 1) {
-        // player wins, so they get to slash
         msg.innerHTML = names[m] + " beats " + names[c] + "! Strike its heart!";
 
         waitingForHit = true;
@@ -747,10 +747,10 @@ function choose(m) {
 
         document.getElementById("hitBtn").style.display = "inline-block";
     } else {
-        // player loses a heart
         myHearts--;
 
         msg.innerHTML = names[c] + " beats " + names[m] + ". You lost a heart...";
+
         updateHearts();
 
         if (myHearts <= 0) {
@@ -765,11 +765,11 @@ function choose(m) {
     }
 }
 
-// slash button, takes one of its hearts
 function hit() {
     if (!waitingForHit) return;
 
     waitingForHit = false;
+
     slashSound();
 
     deHearts--;
@@ -787,8 +787,6 @@ function hit() {
     }
 }
 
-
-// win or lose screen
 function endGame(won) {
     show("end");
 
@@ -810,13 +808,12 @@ function endGame(won) {
     }
 }
 
-// ----- secrets -----
+// ----- SECRETS -----
 
 var found = {};
 var totalSecrets = 6;
 var secretTimer;
 
-// marks a secret as found and shows the yellow popup
 function foundSecret(name, message) {
     var box = document.getElementById("secretBox");
     var isNew = !found[name];
@@ -825,7 +822,9 @@ function foundSecret(name, message) {
         found[name] = true;
 
         var count = Object.keys(found).length;
-        document.getElementById("secretCount").innerHTML = "Secrets found: " + count + " / " + totalSecrets;
+
+        document.getElementById("secretCount").innerHTML =
+            "Secrets found: " + count + " / " + totalSecrets;
 
         var label = "SECRET FOUND (" + count + "/" + totalSecrets + "):";
 
@@ -838,19 +837,20 @@ function foundSecret(name, message) {
         }
     }
 
-    // no message = count it quietly, no popup
+    // no message = count the secret silently, no yellow box
     if (!message) return;
 
     box.innerHTML = message;
     box.style.display = "block";
 
     clearTimeout(secretTimer);
+
     secretTimer = setTimeout(function() {
         box.style.display = "none";
     }, 3500);
 }
 
-// secret 1: click my name 5 times
+// SECRET 1: CLICK NAME 5 TIMES
 var nameClicks = 0;
 
 document.getElementById("myName").onclick = function() {
@@ -858,16 +858,20 @@ document.getElementById("myName").onclick = function() {
 
     if (nameClicks == 5) {
         nameClicks = 0;
-        foundSecret("name", "Hi! You clicked my name 5 times. Thanks for visiting!");
+
+        foundSecret(
+            "name",
+            "Hi! You clicked my name 5 times. Thanks for visiting!"
+        );
     }
 };
 
-// secret 2: the eye
+// SECRET 2: EYE
 function eyeClick() {
     foundSecret("eye", "I see you too... 👁️");
 }
 
-// secret 3: poke the demon 3 times (it talks back)
+// SECRET 3: POKE DEMON 3 TIMES (the anomaly talks back)
 var pokes = 0;
 var pokeLocked = false;
 var sayTimer;
@@ -877,8 +881,6 @@ var pokeLines = [
     "Stop poking me. I won't ask again."
 ];
 
-
-// show the anomaly's text, hides after 3.5 sec
 function demonSay(text, shout) {
     var el = document.getElementById("demonSay");
 
@@ -895,7 +897,6 @@ function demonSay(text, shout) {
     }, 3500);
 }
 
-// wipe the poke count and text
 function resetDemonTalk() {
     pokes = 0;
     pokeLocked = false;
@@ -910,7 +911,6 @@ function resetDemonTalk() {
 function pokeDemon() {
     var d = document.getElementById("demon");
 
-    // restart the shake animation
     d.classList.remove("poked");
     void d.offsetWidth;
     d.classList.add("poked");
@@ -923,22 +923,21 @@ function pokeDemon() {
         demonSay("I SAID STOP IT!!!", true);
         foundSecret("demon", "");
     } else {
-        // 4th poke and up = jumpscare every time
+        // 4th click and every click after: sudden jumpscare (image + sound), again and again
         jumpscare();
     }
 }
 
-// secrets 4, 5, 6: keyboard (4 = cheat code, 5 = "boo", 6 = win the game)
+// SECRETS 4, 5, 6: KEYBOARD (4 = cheat code, 5 = "boo", 6 = beat the game)
 var typed = "";
 
 var code = ["g", "g", "d", "h", "i"];
 var codePos = 0;
 
 document.addEventListener("keydown", function(e) {
-    // ignore shift, enter, etc
     if (e.key.length > 1) return;
 
-    // cheat code check
+    // CHEAT CODE
     if (e.key.toLowerCase() == code[codePos]) {
         codePos++;
 
@@ -949,11 +948,10 @@ document.addEventListener("keydown", function(e) {
             ultimate();
         }
     } else {
-        // if they hit the first key again, keep that progress
         codePos = (e.key.toLowerCase() == code[0]) ? 1 : 0;
     }
 
-    // keep the last 10 letters typed, check for "boo"
+    // TYPED WORD
     typed = (typed + e.key.toLowerCase()).slice(-10);
 
     if (typed.slice(-3) == "boo") {
@@ -964,7 +962,7 @@ document.addEventListener("keydown", function(e) {
     }
 });
 
-// ----- phone secret buttons (the faint ones) -----
+// ----- MOBILE SECRET CONTROLS (hidden faint buttons) -----
 
 function mobileBoo() {
     foundSecret("boo", "You found the magic word...");
@@ -976,22 +974,23 @@ function mobileUltimate() {
     ultimate();
 }
 
-// ----- ultimate attack -----
+// ----- ULTIMATE ATTACK -----
 
-// put a music file link here if you want custom music, empty = drone sound
 var ULT_MUSIC = "";
 var ultRunning = false;
 
-// one random slash line on the screen
 function slash() {
     var box = document.getElementById("ultimate");
     var line = document.createElement("div");
 
     line.className = "slash";
     line.style.top = Math.floor(Math.random() * 100) + "%";
-    line.style.transform = "rotate(" + (Math.floor(Math.random() * 140) - 70) + "deg)";
+
+    line.style.transform =
+        "rotate(" + (Math.floor(Math.random() * 140) - 70) + "deg)";
 
     box.appendChild(line);
+
     slashSound();
 
     setTimeout(function() {
@@ -999,23 +998,18 @@ function slash() {
     }, 250);
 }
 
-// drum hit, big = longer and louder
 function drum(big) {
     beep(big ? 50 : 70, "sine", big ? 1.6 : 0.5, big ? 1 : 0.7);
     beep(big ? 100 : 140, "triangle", 0.3, 0.3);
 }
 
-// creepy low background sound
 function darkDrone() {
     beep(55, "sawtooth", 7, 0.08);
     beep(58.3, "sawtooth", 7, 0.08);
     beep(82, "sawtooth", 7, 0.04);
 }
 
-
-// the whole ultimate, it's all timed with setTimeout
 function ultimate() {
-    // don't start again if it's already running
     if (ultRunning) return;
 
     ultRunning = true;
@@ -1025,7 +1019,6 @@ function ultimate() {
 
     var t = 0;
 
-    // runs fn after ms (just a shortcut)
     function at(ms, fn) {
         setTimeout(fn, ms);
     }
@@ -1038,7 +1031,7 @@ function ultimate() {
         darkDrone();
     }
 
-    // 1. white flash
+    // 1. WHITE FLASH
     box.style.display = "flex";
     box.className = "";
     box.style.background = "#fff";
@@ -1050,7 +1043,7 @@ function ultimate() {
         box.style.background = "radial-gradient(circle, #2b0000, #000 70%)";
     });
 
-    // 2. big kanji
+    // 2. KANJI
     at(700, function() {
         text.style.color = "#c1121f";
         text.style.fontSize = "18vw";
@@ -1068,7 +1061,7 @@ function ultimate() {
         drum(false);
     });
 
-    // 3. slashes, they get faster each time
+    // 3. SLASHES
     var delays = [320, 290, 260, 230, 200, 170, 140, 140, 140, 140, 140, 140];
 
     t = 2400;
@@ -1090,7 +1083,7 @@ function ultimate() {
         t += delays[i];
     }
 
-    // 4. attack name
+    // 4. ATTACK NAME
     at(5200, function() {
         box.style.background = "#fff";
 
@@ -1114,7 +1107,7 @@ function ultimate() {
         drum(true);
     });
 
-    // 6. back to the page
+    // 6. RETURN TO PAGE
     at(8200, function() {
         box.style.display = "none";
         ultRunning = false;
